@@ -7,9 +7,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#0a0c0b;--bg2:#101412;--card:#141916;--text:#f2f4f2;--muted:#9aa5a0;--line:#222a26;--lime:#c6f432;--lime-text:#0b1204;
---hero-img:url("images/boot.jpg"); 
---fb-img:url("images/boots2.png");
---fs-img:url("images/jersey2.jpg");
+--hero-img:url("boot.jpg"); 
+--fb-img:url("boots2.png");
+--fs-img:url("jersey2.jpg");
 color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--bg)}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
 *{box-sizing:border-box}
@@ -195,11 +195,11 @@ var PHONE="94761587884";
    type: "Football boots" or "Jerseys" (exactly)
    old: the crossed-out price (use "" for none)   img: photo path like "images/predator.jpg" (use "" for none) */
 var PRODUCTS=[
-{name:"Adidas Predator", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,990", desc:"Imported from Vietnam", img:"images/predator.jpeg"},
-{name:"Adidas F50", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,490", desc:"Imported from Vietnam", img:"images/adidasf50.jpeg"},
-{name:"Nike Mercurial", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,490", desc:"Imported from Vietnam", img:"images/mercurial.jpeg"},
-{name:"Player Version Jersey", type:"Jerseys", old:"Rs. 5,500", price:"Rs. 4,750", desc:"Imported", img:"images/player.jpeg"},
-{name:"Fan Version Jersey", type:"Jerseys", old:"Rs. 3,500", price:"Rs. 2,750", desc:"Imported", img:"images/fan.jpeg"},
+{name:"Adidas Predator", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,990", desc:"Imported from Vietnam", img:"predator.jpeg"},
+{name:"Adidas F50", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,490", desc:"Imported from Vietnam", img:"adidasf50.jpeg"},
+{name:"Nike Mercurial", type:"Football boots", old:"Rs. 18,000", price:"Rs. 16,490", desc:"Imported from Vietnam", img:"mercurial.jpeg"},
+{name:"Player Version Jersey", type:"Jerseys", old:"Rs. 5,500", price:"Rs. 4,750", desc:"Imported", img:"player.jpeg"},
+{name:"Fan Version Jersey", type:"Jerseys", old:"Rs. 3,500", price:"Rs. 2,750", desc:"Imported", img:"fan.jpeg"},
 ];
 
 function wa(t){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)}
